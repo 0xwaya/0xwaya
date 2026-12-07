@@ -13,7 +13,7 @@
 **Founder of [WayaLabs](https://wayalabs.com), an AI solutions studio in Cincinnati, Ohio.**<br>
 Building trustworthy LLM agents: secure, auditable AI that runs real businesses. Open-source contributor.
 
-[![Website](https://img.shields.io/badge/wayalabs.com-0b0d12?style=flat-square&logo=vercel&logoColor=white)](https://wayalabs.com) [![X](https://img.shields.io/badge/@0xwaya-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/0xwaya) [![LinkedIn](https://img.shields.io/badge/in/0xwaya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/0xwaya/) [![WayaLabs org](https://img.shields.io/badge/@wayalabs-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/wayalabs)
+[![Website](https://img.shields.io/badge/wayalabs.com-0b0d12?style=flat-square&logo=vercel&logoColor=white)](https://wayalabs.com) [![X](https://img.shields.io/badge/@0xwaya-000000?style=flat-square&logo=x&logoColor=white)](https://x.com/0xwaya) [![LinkedIn](https://img.shields.io/badge/in%2F0xwaya-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/0xwaya/) [![WayaLabs org](https://img.shields.io/badge/@wayalabs-24292f?style=flat-square&logo=github&logoColor=white)](https://github.com/wayalabs)
 
 </div>
 
