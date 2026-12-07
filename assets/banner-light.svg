@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-labelledby="t">
+  <title id="t">WayaLabs. Trustworthy LLM agents.</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#eef2f8"/>
+    </linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0b0d12"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="240" rx="16" fill="url(#bg)" stroke="#d0d7de"/>
+  <polyline points="80,72 124,170 168,92 212,170 256,72" fill="none" stroke="url(#ac)" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="320" y="118" font-size="64" font-weight="700" fill="#0b0d12">WayaLabs</text>
+    <text x="322" y="162" font-size="26" fill="#57606a">Trustworthy LLM agents. Secure, auditable, in production.</text>
+  </g>
+</svg>
