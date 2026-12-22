@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://wayalabs.com">
-  <img src="https://raw.githubusercontent.com/wayalabs/wayalabs/main/public/og.png" alt="WayaLabs — AI Solutions Studio" width="800">
+  <img src="https://raw.githubusercontent.com/wayalabs/wayalabs/main/public/og.png" alt="Wayalabs — AI Solutions Studio" width="800">
 </a>
 
 # Edward Mercado
